@@ -1,0 +1,13 @@
+name: DadaSafePaste
+main: it.dadasmp.safepaste.DadaSafePaste
+version: 1.0.0
+api-version: '1.21'
+depend: [WorldEdit]
+commands:
+  dadasafepaste:
+    description: Paste sicuro della schematic Summer in SpawnProve.
+    usage: /dadasafepaste
+    permission: dadasafepaste.admin
+permissions:
+  dadasafepaste.admin:
+    default: op
